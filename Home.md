@@ -14,6 +14,3 @@ Welcome to the PhotoSite wiki!
 
 Youtube link – 
 
-1.  Result of first URL - http://localhost:3000/user/index. List of all the users with their user-id, first-name and last-name information.
-
-![](file:///Users/kholenarsipuramo/Desktop/s1.png)

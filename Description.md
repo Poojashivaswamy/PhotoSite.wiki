@@ -12,5 +12,5 @@ Welcome to the PhotoSite wiki!
 •	http://localhost:3000/user/index 
 •	http://localhost:3000/photo/index/id
 
-Youtube link – https://www.youtube.com/watch?v=IbGKzGEPico&feature=youtu.be
+Youtube link – https://youtu.be/As1oYCdAGAo
 

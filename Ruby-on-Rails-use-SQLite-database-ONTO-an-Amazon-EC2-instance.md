@@ -53,4 +53,14 @@ aws ec2 create-instance-export-task --description "RHEL5 instance" --instance-id
 # SPECIAL ISSUE 2 SOLVE---what happens when reboot instance& what can you do?
 --> every time when reboot happens. a new DNS name/IP address gets generated. In such case, the **Elastic IP** will be used to login into the EC2 instance and access. 
 
-Steps to create Elastic IP:
+### a.Steps to create Elastic IP:
+
+### b.once you create an Elastic IP address associate it to instance as shown below
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/associate%20IP%20address.png)
+
+### c.login using Elastic IP address instead of public DNS as shown before.
+ssh -i "poojakey1.pem" ubuntu@35.172.142.4
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ssh%20using%20elstic%20ip%20address.png)
+
+### d.we can also access the webpage using elastic IP address.
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/access%20using%20elastic%20ip%20address.png)

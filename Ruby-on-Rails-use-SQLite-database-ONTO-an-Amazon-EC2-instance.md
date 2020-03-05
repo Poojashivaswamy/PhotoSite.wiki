@@ -48,3 +48,9 @@
 ## execute the below command.
 
 aws ec2 create-instance-export-task --description "RHEL5 instance" --instance-id i-0a4a46a00a811e9a2 --target-environment vmware --export-to-s3-task DiskImageFormat=vmdk,ContainerFormat=ova,S3Bucket=my-photosite-bucket,S3Prefix=RHEL5
+
+
+# SPECIAL ISSUE 2 SOLVE---what happens when reboot instance& what can you do?
+--> every time when reboot happens. a new DNS name/IP address gets generated. In such case, the **Elastic IP** will be used to login into the EC2 instance and access. 
+
+Steps to create Elastic IP:

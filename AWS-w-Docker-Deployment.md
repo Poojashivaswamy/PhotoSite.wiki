@@ -62,7 +62,7 @@ Section 2- Demonstration of application launching n working
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ssh%20into%20instance%20using%20dns.png)
 
 
-# 5. docker login --username foo --password-stdin < ./password
+# 5. docker login --username poojakarthik --password-stdin < ./password
 
 # 6.docker pull poojakarthik/photo
 ## ref: https://hub.docker.com/repository/docker/poojakarthik/photo

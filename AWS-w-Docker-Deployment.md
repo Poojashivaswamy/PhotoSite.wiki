@@ -69,8 +69,10 @@ Section 2- Demonstration of application launching n working
 8.accessing the page from my machine browser
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/Screen%20Shot%202020-03-05%20at%201.47.14%20AM.png)
 
+Section 3- Implemented all the required steps and application on EC2 is deployed successfully.
+Section 4 - Youtube URL- 
 
-# SPECIAL ISSUE 1 You must SOLVE---what happens when an instance stops running
+Section 5- SPECIAL ISSUE 1 You must SOLVE---what happens when an instance stops running
  ## 1. go to S3
 ## 2. create a bucket by giving your custom readable name.
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/create%20bucket.png)
@@ -82,7 +84,7 @@ Section 2- Demonstration of application launching n working
 aws ec2 create-instance-export-task --description "RHEL5 instance" --instance-id i-0a4a46a00a811e9a2 --target-environment vmware --export-to-s3-task DiskImageFormat=vmdk,ContainerFormat=ova,S3Bucket=my-photosite-bucket,S3Prefix=RHEL5
 
 
-# SPECIAL ISSUE 2 SOLVE---what happens when reboot instance& what can you do?
+Section 6- SPECIAL ISSUE 2 SOLVE---what happens when reboot instance& what can you do?
 --> every time when reboot happens. a new DNS name/IP address gets generated. In such case, the **Elastic IP** will be used to login into the EC2 instance and access. 
 
 ### a.Steps to create Elastic IP:

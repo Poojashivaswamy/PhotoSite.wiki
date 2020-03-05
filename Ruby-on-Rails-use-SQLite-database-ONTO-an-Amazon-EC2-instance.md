@@ -16,3 +16,8 @@
 
 # 2.7. click launch and generate keypair and download. PFB screenshot for reference.
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/keypair.png)
+
+
+# 3. Created 2 instances by following above step 2.
+
+

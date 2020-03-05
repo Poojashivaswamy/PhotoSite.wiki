@@ -58,6 +58,7 @@ aws ec2 create-instance-export-task --description "RHEL5 instance" --instance-id
 ### b.once you create an Elastic IP address associate it to instance as shown below
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/associate%20IP%20address.png)
 
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/elastic%20ip%20address.png)
 ### c.login using Elastic IP address instead of public DNS as shown before.
 ssh -i "poojakey1.pem" ubuntu@35.172.142.4
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ssh%20using%20elstic%20ip%20address.png)

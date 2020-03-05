@@ -12,9 +12,21 @@ step3- check if the docker has installed using the $docker --version and $docker
 
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%201.png)
 
-step4- 
+step4- Inside the directory of our existing application, create a "dockerfile" and entrypoint.sh. These two file play a main role in building the environment to run my rails app by downloading all the dependencies for docker container. 
 
+step 5- Run a docker which build docker image. $sudo docker build . -t <image_tag_name>
+(Screen of this build docker is two page terminal output, because it shows all the dependencies have been downloaded  and run.
+Docker image will be build and can be viewed by giving $docker images. 
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20images.png)
 
+step 6 - After successfully creating docker image, docker container is created and can be viewed with this command. $sudo docker ps -a (gives the list and information of all the containers created)
+
+step 7 - $ docker container run -d <image id> 
+We need to run a container with image id. Because Docker containers encapsulate everything an application needs to run, it allow applications to run on this docker host.
+
+step 8- To run our application. 
+docker run -p 3000:3000 <image id>
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20final%20step.png)
 
 # 1. Launch instance
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/launch_instance.png)

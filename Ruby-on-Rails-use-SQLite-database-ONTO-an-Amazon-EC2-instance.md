@@ -37,3 +37,14 @@
 
 8.accessing the page from my machine browser
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/Screen%20Shot%202020-03-05%20at%201.47.14%20AM.png)
+
+
+# SPECIAL ISSUE 1 You must SOLVE---what happens when an instance stops running
+ ## 1. go to S3
+## 2. create a bucket by giving your custom readable name.
+
+## 3. To export your instance, use the create-instance-export-task command.
+## a. get an instance id from instances
+## execute the below command.
+
+aws ec2 create-instance-export-task --description "RHEL5 instance" --instance-id i-0a4a46a00a811e9a2 --target-environment vmware --export-to-s3-task DiskImageFormat=vmdk,ContainerFormat=ova,S3Bucket=my-photosite-bucket,S3Prefix=RHEL5

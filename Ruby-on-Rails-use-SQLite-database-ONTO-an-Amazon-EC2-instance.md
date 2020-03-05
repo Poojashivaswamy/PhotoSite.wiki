@@ -30,6 +30,7 @@
 # 5. docker login --username foo --password-stdin < ./password
 
 # 6.docker pull poojakarthik/photo
+## ref: https://hub.docker.com/repository/docker/poojakarthik/photo
 
 # 7.docker run -p 3000:3000 poojakarthik/photo
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20run.png)

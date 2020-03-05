@@ -9,7 +9,9 @@ Steps of Dockerizing the rails application:
 step1- Installing docker desktop on our local machine- Installs an application dosker.app and all packages of docker to our local machine.
 step2 - Create an account in https://hub.docker.com/ - which we can push the docker images and can make it public viewable.
 step3- check if the docker has installed using the $docker --version and $docker info
-https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%201.png
+
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%201.png)
+
 step4- 
 
 

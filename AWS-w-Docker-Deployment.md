@@ -66,8 +66,9 @@ Section 2- Demonstration of application launching n working
 # 7.docker run -p 3000:3000 poojakarthik/photo
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20run.png)
 
-8.accessing the page from my machine browser
-![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/Screen%20Shot%202020-03-05%20at%201.47.14%20AM.png)
+8.accessing the page from my machine browser using the IP address of EC2.
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ec2finalrunningapp.png)
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ec2runningfianl2.png)
 
 Section 3- Implemented all the required steps and application on EC2 is deployed successfully.
 Section 4 - Youtube URL- 

@@ -3,7 +3,7 @@ Section 1
 Description:
 This project is to first dockerize the Simple PhotoSite in Ruby on Rails use SQLite database and then deploy an dockerized rails application onto Amazon EC2 instance. The three step process is first we will deploy your Project into this Docker Container and check if the application works fine. Second process is to push the docker image to docker hub where in further it will be useful to fetch the docker image to Amazon EC2 instance. Final step is run a docker commands inside EC2 instance which. Steps are included in the following sections.
 
-Youtube link: 
+Youtube link: https://youtu.be/fvYJV2XEdXA
 
 Steps of Dockerizing the rails application:
 step1- Installing docker desktop on our local machine- Installs an application dosker.app and all packages of docker to our local machine.
@@ -75,7 +75,7 @@ Section 2- Demonstration of application launching n working
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ec2runningfianl2.png)
 
 Section 3- Implemented all the required steps and application on EC2 is deployed successfully. No error at this time.
-Section 4 - Youtube URL- 
+Section 4 - Youtube URL- https://youtu.be/fvYJV2XEdXA
 
 Section 5- SPECIAL ISSUE 1 You must SOLVE---what happens when an instance stops running
  ## 1. go to S3

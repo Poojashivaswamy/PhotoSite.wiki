@@ -1,11 +1,11 @@
-1. Launch instance
+# 1. Launch instance
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/launch_instance.png)
 
-2.1.select latest "Ubuntu Server 18.04 LTS (HVM)"
+## 2.1.select latest "Ubuntu Server 18.04 LTS (HVM)"
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/step1.png)
-2.2. Choose an Instance Type as General purpose t2.micro Free tier eligible.
+# 2.2. Choose an Instance Type as General purpose t2.micro Free tier eligible.
 
-2.3. Configure default Instance Details
+# 2.3. Configure default Instance Details
 
 2.4.Add Storage - click next to choose default 
 

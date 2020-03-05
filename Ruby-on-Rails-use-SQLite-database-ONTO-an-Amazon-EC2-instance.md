@@ -11,7 +11,7 @@
 
 # 2.5. click next
 
-# #2.6. Configure Security Group -  select custom TCP rule, port range as "0-3000" & source as 0.0.0.0/0. 
+# 2.6. Configure Security Group -  select custom TCP rule, port range as "0-3000" & source as 0.0.0.0/0. 
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/security_group.png)
 
 # 2.7. click launch and generate keypair and download. PFB screenshot for reference.

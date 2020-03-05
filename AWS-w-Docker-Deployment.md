@@ -28,6 +28,10 @@ step 8- To run our application.
 docker run -p 3000:3000 <image id>
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20final%20step.png)
 
+set 9- create a repository in docker hub, and then push the docker image to docker hub repository.
+$ docker push <respository_name>/<image name>:latest
+Where this docker image will be pulled to EC2 instance from docker hub.
+
 Section 2- Demonstration of application launching n working
 # 1. Launch instance
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/launch_instance.png)

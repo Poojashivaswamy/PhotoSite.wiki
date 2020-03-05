@@ -42,6 +42,7 @@
 # SPECIAL ISSUE 1 You must SOLVE---what happens when an instance stops running
  ## 1. go to S3
 ## 2. create a bucket by giving your custom readable name.
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/create%20bucket.png)
 
 ## 3. To export your instance, use the create-instance-export-task command.
 ## a. get an instance id from instances

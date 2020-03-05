@@ -19,5 +19,16 @@
 
 
 # 3. Created 2 instances by following above step 2.
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/instacnes%20running.png)
 
+# 4.select the instance you want to connect and follow the steps defined in pop-up window . copy/paste the ssh Example:
+# ssh -i "poojakey1.pem" ubuntu@ec2-35-172-142-4.compute-1.amazonaws.com
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/connect%20your%20instance.png)
+
+# 5. docker login --username foo --password-stdin < ./password
+
+# 6.docker pull poojakarthik/photo
+
+# 7.docker run -p 3000:3000 poojakarthik/photo
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20run.png)
 

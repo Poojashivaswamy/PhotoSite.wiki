@@ -34,3 +34,5 @@
 # 7.docker run -p 3000:3000 poojakarthik/photo
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/docker%20run.png)
 
+8.accessing the page from my machine browser
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/Screen%20Shot%202020-03-05%20at%201.47.14%20AM.png)

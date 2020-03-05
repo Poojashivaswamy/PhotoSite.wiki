@@ -23,8 +23,9 @@
 
 # 4.select the instance you want to connect and follow the steps defined in pop-up window . copy/paste the ssh Example:
 # ssh -i "poojakey1.pem" ubuntu@ec2-35-172-142-4.compute-1.amazonaws.com
-![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ssh%20into%20instance%20using%20dns.png)
 ![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/connect%20your%20instance.png)
+![](https://github.com/Poojashivaswamy/PhotoSite/blob/master/tmp/ssh%20into%20instance%20using%20dns.png)
+
 
 # 5. docker login --username foo --password-stdin < ./password
 
